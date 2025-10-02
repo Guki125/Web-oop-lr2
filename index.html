@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №2 - Варіант 8</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Лабораторна робота №2</h1>
+            <h2 class="subtitle">Робота з вивченими методами</h2>
+            <div class="variant-badge">Варіант 8</div>
+        </header>
+
+        <div class="content">
+            <div class="card input-card">
+                <div class="card-header">
+                    <h3>📊 Вхідні дані</h3>
+                </div>
+                <div class="card-body">
+                    <div class="data-grid">
+                        <div class="data-item">
+                            <span class="data-label">Масив чисел:</span>
+                            <span class="data-value array-value">[11, 5, 13, 7, 24]</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-label">Поріг P:</span>
+                            <span class="data-value">15</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-label">Число F (факторіал):</span>
+                            <span class="data-value">5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="calculateBtn" class="calculate-btn">
+                <span class="btn-text">🚀 Виконати обчислення</span>
+                <div class="btn-loader"></div>
+            </button>
+
+            <div class="card results-card">
+                <div class="card-header">
+                    <h3>📈 Результати обчислень</h3>
+                </div>
+                <div class="card-body">
+                    <div id="output" class="results-output">
+                        <div class="placeholder">
+                            Натисніть кнопку "Виконати обчислення" для отримання результатів
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="console-card">
+                <div class="console-header">
+                    <h4>🖥️ Консоль виводу</h4>
+                    <button id="clearConsole" class="clear-btn">Очистити</button>
+                </div>
+                <div id="consoleOutput" class="console-output"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Лабораторна робота з ООРВЗ | Виконав: студент групи</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
